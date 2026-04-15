@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.cprdarija.trainer",
+    "sha256_cert_fingerprints": ["73:99:3E:60:8B:8B:93:93:E0:A6:47:CB:C4:C7:E6:64:B4:6D:A5:9E:AF:42:49:58:B3:2C:CA:72:08:85:BA:97"]
+  }
+}]
